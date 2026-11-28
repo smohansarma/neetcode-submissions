@@ -1,0 +1,11 @@
+def arrayflatten(arr):
+  flatten=[]
+  for element in arr:
+    if isinstance(element,list):
+      flatten.extend(element)
+    else:
+      flatten.append(element)
+
+  return flatten
+
+print(arrayflatten(arr=[1,[2,3],4,[5,6]]))
